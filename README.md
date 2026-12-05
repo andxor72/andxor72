@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:2c5364&amp;height=190&amp;section=header&amp;text=Jaehyeon%20Choi&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=Hardware%20%26amp%3B%20Firmware%20Engineer&amp;descAlignY=62&amp;descSize=18" width="100%" alt="Jaehyeon Choi — Hardware &amp; Firmware Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:2c5364&amp;height=190&amp;section=header&amp;text=Jaehyun%20Choi&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=Hardware%20%26amp%3B%20Firmware%20Engineer&amp;descAlignY=62&amp;descSize=18" width="100%" alt="Jaehyun Choi — Hardware &amp; Firmware Engineer" />
 
-### Hi, I'm Jaehyeon Choi (@andxor72)
+### Hi, I'm Jaehyun Choi (@andxor72)
 
 **Hardware & Firmware Engineer — Building field-ready IoT, EV Power & Embedded Systems**
 
